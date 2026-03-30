@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DJI Quadcopters</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+    <div class="container">
+        <div class="logo">
+            <a href="#"><img src="img/logo.svg" alt="DJI"></a>
+        </div>
+        <div class="header-right">
+            <div class="search-bar">
+                <input type="text" placeholder="Поиск...">
+                <button>🔍</button>
+            </div>
+            <div class="cart-icon" id="cartIcon">
+                <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <circle cx="9" cy="21" r="1"/>
+                    <circle cx="20" cy="21" r="1"/>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                </svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main class="main">
+    <div class="container">
+        <div id="productsContainer" class="products-grid"></div>
+        <div id="pagination" class="pagination"></div>
+    </div>
+</main>
+
+<!-- Cart Sidebar -->
+<div class="overlay" id="cartOverlay"></div>
+<div class="cart" id="cartSidebar">
+    <div class="cart-header">
+        <h2>Корзина</h2>
+        <span class="close-cart" id="closeCartBtn">&times;</span>
+    </div>
+    <div id="cartItemsContainer" class="cart-items">
+        <div class="empty-cart">Ваша корзина пуста</div>
+    </div>
+    <div class="cart-footer hidden" id="cartFooter">
+        <div class="cart-total">
+            <span>Итого:</span>
+            <span id="cartTotalPrice">0 ₽</span>
+        </div>
+        <button class="checkout-btn">Оформить заказ</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
